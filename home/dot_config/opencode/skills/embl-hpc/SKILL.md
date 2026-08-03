@@ -53,7 +53,7 @@ You have access to pages from a Wiki for the cluster in this skill folder. You m
 * **`@cache "Hardware - cluster Wiki.md"`**: Check the hardware when you need to submit jobs to ensure valid parameters.
 * **`@cache "Software - cluster Wiki.md"`**: Check this for software installation rules and modules.
 * **`@cache "Slurm REST API - cluster Wiki.md"`**: Use it to get a REST API token via `ssh cluster scontrol...` (see the contents), then use it to monitor job status.
-* **`@cache modules_2026-07-08.txt`**: Read this BEFORE adding module load commands.
+* **`@cache modules_2026-07-23.txt`**: Read this BEFORE adding module load commands. (Regenerated 2026-07-23 via `module avail` on login1.)
 * **`@cache sample_submission.sh`**: Baseline template for submission scripts.
 
 ## Execution Rules
