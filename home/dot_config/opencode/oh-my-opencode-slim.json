@@ -1,11 +1,11 @@
 {
   "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
-  "preset": "deepseek-pro",
+  "preset": "Orchestrator-flash",
   "multiplexer": {
     "type": "herdr"
   },
   "presets": {
-    "deepseek-pro": {
+    "Orchestrator-pro": {
       "orchestrator": {
         "model": "deepseek/deepseek-v4-pro",
         "variant": "high",
@@ -49,6 +49,55 @@
       },
       "fixer": {
         "model": "deepseek/deepseek-v4-pro",
+        "variant": "high",
+        "skills": [],
+        "mcps": []
+      }
+    },
+    "Orchestrator-flash": {
+      "orchestrator": {
+        "model": "deepseek/deepseek-v4-flash",
+        "variant": "high",
+        "skills": [
+          "*"
+        ],
+        "mcps": [
+          "*",
+          "!context7"
+        ]
+      },
+      "oracle": {
+        "model": "deepseek/deepseek-v4-flash",
+        "variant": "high",
+        "skills": [
+          "simplify"
+        ],
+        "mcps": []
+      },
+      "librarian": {
+        "model": "deepseek/deepseek-v4-flash",
+        "variant": "high",
+        "skills": [],
+        "mcps": [
+          "websearch",
+          "context7",
+          "gh_grep"
+        ]
+      },
+      "explorer": {
+        "model": "deepseek/deepseek-v4-flash",
+        "variant": "high",
+        "skills": [],
+        "mcps": []
+      },
+      "designer": {
+        "model": "deepseek/deepseek-v4-flash",
+        "variant": "high",
+        "skills": [],
+        "mcps": []
+      },
+      "fixer": {
+        "model": "deepseek/deepseek-v4-flash",
         "variant": "high",
         "skills": [],
         "mcps": []

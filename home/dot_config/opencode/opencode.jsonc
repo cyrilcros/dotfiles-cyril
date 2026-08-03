@@ -13,7 +13,15 @@
     }
   },
   "permission": {
-    "lsp": "allow"
+    "lsp": "allow",
+    "read": {
+      "~/.hpc_config": "allow",
+      "~/.hpc_reference": "allow"
+    },
+    "external_directory": {
+      "~/.hpc_config": "allow",
+      "~/.hpc_reference": "allow"
+    }
   },
   "mcp": {
     "context7": {
