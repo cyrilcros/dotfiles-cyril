@@ -19,6 +19,8 @@
       "~/.hpc_reference": "allow"
     },
     "external_directory": {
+      "/tmp/opencode": "allow",
+      "/tmp/opencode/**": "allow",
       "~/.hpc_config": "allow",
       "~/.hpc_reference": "allow"
     }
