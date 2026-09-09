@@ -34,6 +34,26 @@
       "headers": {
         "CONTEXT7_API_KEY": "{env:CONTEXT7_API_KEY}"
       }
+    },
+    "pdbe-api": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "pdbe-mcp-server",
+        "--server-type",
+        "pdbe_api_server"
+      ],
+      "enabled": true
+    },
+    "pdbe-search": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "pdbe-mcp-server",
+        "--server-type",
+        "pdbe_search_server"
+      ],
+      "enabled": true
     }
   },
   "plugin": [
