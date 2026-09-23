@@ -39,6 +39,8 @@
       "type": "local",
       "command": [
         "uvx",
+        "--python",
+        "3.12",
         "pdbe-mcp-server",
         "--server-type",
         "pdbe_api_server"
@@ -49,6 +51,8 @@
       "type": "local",
       "command": [
         "uvx",
+        "--python",
+        "3.12",
         "pdbe-mcp-server",
         "--server-type",
         "pdbe_search_server"
