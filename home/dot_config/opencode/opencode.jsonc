@@ -45,7 +45,7 @@
         "--server-type",
         "pdbe_api_server"
       ],
-      "enabled": true
+      "enabled": false
     },
     "pdbe-search": {
       "type": "local",
@@ -57,7 +57,7 @@
         "--server-type",
         "pdbe_search_server"
       ],
-      "enabled": true
+      "enabled": false
     }
   },
   "plugins": [
