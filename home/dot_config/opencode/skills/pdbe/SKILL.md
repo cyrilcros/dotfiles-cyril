@@ -29,6 +29,10 @@ Coordinate    https://www.ebi.ac.uk/pdbe/entry-files/download/{pdb_id}.cif
 - Missing data → HTTP 404 with `{"message":"Requested endpoint does not contain any data"}`
   (e.g. `modified_AA_or_NA` for an entry with no modified residues). Not an error.
 - Coordinates are not returned inline; get URLs from `/pdb/entry/files/{id}`.
+- Validation paths carry an `/entry/` segment:
+  `/validation/summary_quality_scores/entry/{pdb_id}`. Dropping it gives
+  `{"detail":"Not Found"}`, which is a routing miss, not missing data.
+- `interface_residues` returns 404 for single-chain entries (no interfaces exist).
 
 ## Common REST recipes
 
@@ -49,8 +53,10 @@ curl -s $B/pdb/entry/publications/1cbs
 curl -s $B/pdb/entry/status/1cbs             # obsolete / replaced-by
 curl -s $B/pdb/entry/files/1cbs              # download URLs (cif, pdb, SIFTS, validation)
 curl -s $B/pdb/sequence/1cbs/A               # one-letter sequence for chain A
-curl -s $B/pdb/entry/interface_residues/1cbs
-curl -s $B/validation/summary_quality_scores/1cbs
+curl -s $B/pdb/entry/interface_residues/1cbs   # 404 when the entry has a single chain
+curl -s $B/validation/summary_quality_scores/entry/6m0j
+curl -s $B/validation/key_validation_stats/entry/6m0j
+curl -s $B/validation/outliers/all/6m0j
 curl -s $B/compound/similarity/REA           # compounds similar to a chemical component
 curl -s $B/compound/substructures/REA
 curl -s $B/uniprot/best_structures/P00698   # best PDB entries for a UniProt accession
